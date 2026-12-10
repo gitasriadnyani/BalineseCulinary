@@ -55,12 +55,12 @@ android {
             }
         }
 
-        // Lewati pemeriksaan Lint pada build release sementara
+
         lint {
             checkReleaseBuilds = false
         }
 
-        // Agar file model TFLite tidak dikompres
+
         androidResources {
             noCompress += "tflite"
         }
@@ -87,11 +87,7 @@ dependencies {
     androidTestImplementation(libs.androidx.ui.test.junit4)
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
-    // Library untuk fitur Crop Gambar (Wajib ada)
     implementation("com.github.yalantis:ucrop:2.2.8-native")
-
-    // Library untuk memproses & memuat gambar dengan cepat
-    // implementation("com.github.bumptech.glide:glide:4.16.0")
     implementation("io.coil-kt:coil-compose:2.6.0")
     implementation("androidx.core:core-splashscreen:1.0.1")
     implementation("com.google.code.gson:gson:2.10.1")
@@ -107,7 +103,6 @@ dependencies {
 }
 
 android {
-    // Tambahkan ini agar model tflite tidak dikompres oleh sistem
     androidResources {
         noCompress += "tflite"
     }
