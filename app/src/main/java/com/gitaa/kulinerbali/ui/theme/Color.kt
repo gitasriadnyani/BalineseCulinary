@@ -19,12 +19,12 @@ val SecondaryLight = Color(0xFF8A652B)
 val BackgroundLight = Color(0xFFFAF7F0)
 val SurfaceLight = Color(0xFFFFFFFF)
 
-// Warna bawaan Android Studio (biarkan saja)
+// Warna bawaan Android Studio
 val Purple80 = Color(0xFFD0BCFF)
 val PurpleGrey80 = Color(0xFFCCC2DC)
 val Pink80 = Color(0xFFEFB8C8)
 
-// WARNA KUSTOM BALI FOODLENS KITA (Tambahkan di sini)
+// WARNA KUSTOM BALI FOODLENS
 val DarkCharcoal = Color(0xFF242424)
 val RoyalGold = Color(0xFFD4AF37)
 val BrokenWhite = Color(0xFFFDFBF7)

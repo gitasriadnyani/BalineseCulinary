@@ -91,7 +91,7 @@ fun ResultScreen(
         containerColor = bgColor
     ) { paddingValues ->
 
-        // JIKA DATA TIDAK DITEMUKAN (Mencegah tampilan data dummy)
+
         if (kuliner == null) {
             Column(
                 modifier = Modifier.fillMaxSize().padding(paddingValues),
@@ -141,8 +141,7 @@ fun ResultScreen(
                             )
                         }
 
-                        // Akurasi Overlay
-                        // PERBAIKAN: Mengubah dari .toInt() menjadi format desimal 2 angka di belakang koma
+
                         val percentage = String.format(Locale.US, "%.2f", confidenceScore * 100)
 
                         Box(
@@ -161,7 +160,7 @@ fun ResultScreen(
                                     .background(RoyalGold)
                             )
                             Text(
-                                // Sekarang memanggil variabel percentage yang baru
+
                                 text = "Akurasi Model: $percentage%",
                                 color = Color.White,
                                 style = MaterialTheme.typography.labelSmall,
@@ -174,7 +173,7 @@ fun ResultScreen(
 
                 Spacer(modifier = Modifier.height(24.dp))
 
-                // --- INFO SECTION ---
+
                 Column(modifier = Modifier.padding(horizontal = 24.dp)) {
                     Text(text = kuliner.name, style = MaterialTheme.typography.titleLarge, fontSize = 26.sp, color = contentColor)
                     Text(text = "Kategori: ${kuliner.category} • ${kuliner.type}", style = MaterialTheme.typography.bodyMedium, color = RoyalGold, fontWeight = FontWeight.Bold)
@@ -183,12 +182,12 @@ fun ResultScreen(
                         Spacer(modifier = Modifier.width(8.dp))
                         Text(text = "• ${inferenceTime}ms", style = MaterialTheme.typography.labelSmall, color = RoyalGold)
                     }
-//                    Text(text = "Dipindai pada $currentDate", style = MaterialTheme.typography.labelSmall, color = Color.Gray)
+//
                 }
 
                 Spacer(modifier = Modifier.height(32.dp))
 
-                // --- DETAIL TIMELINE ---
+
                 Column(modifier = Modifier.padding(horizontal = 24.dp)) {
 
                     // TENTANG

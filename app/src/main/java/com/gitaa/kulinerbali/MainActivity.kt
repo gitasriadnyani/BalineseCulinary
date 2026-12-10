@@ -1,6 +1,9 @@
+@file:Suppress("DEPRECATION")
+
 package com.gitaa.kulinerbali
 
 import android.Manifest
+import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.pm.PackageManager
 import android.graphics.Bitmap
@@ -88,7 +91,7 @@ fun AppNavigation() {
     val coroutineScope = rememberCoroutineScope()
 
     var capturedBitmap by remember { mutableStateOf<Bitmap?>(null) }
-    var currentConfidence by remember { mutableStateOf(0f) }
+    var currentConfidence by remember { mutableFloatStateOf(0f) }
     var currentTimestamp by remember { mutableStateOf("") }
     var isBackCamera by remember { mutableStateOf(true) }
     var inferenceTime by remember { mutableLongStateOf(0L) }
@@ -233,6 +236,7 @@ fun AppNavigation() {
     }
 }
 
+@SuppressLint("DiscouragedApi")
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun ClassificationScreen(
@@ -246,7 +250,7 @@ fun ClassificationScreen(
 
     val randomKulinerImages = remember {
         val list = mutableListOf<Int>()
-        val allKuliner = com.gitaa.kulinerbali.JsonHelper.getKulinerData(context)
+        val allKuliner = JsonHelper.getKulinerData(context)
 
         allKuliner.forEach { kuliner ->
             if (kuliner.image_name.isNotEmpty()) {

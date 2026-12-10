@@ -41,8 +41,8 @@ private val LightColorScheme = lightColorScheme(
 @Composable
 fun TAKulinerBaliTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    // Dynamic color is available on Android 12+
-    dynamicColor: Boolean = false, // Set to false to prioritize our Balinese colors
+
+    dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {
     val colorScheme = when {

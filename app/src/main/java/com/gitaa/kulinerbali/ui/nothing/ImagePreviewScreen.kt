@@ -33,26 +33,22 @@ fun ImagePreviewScreen(
     onCancelClick: () -> Unit = {},
     onConfirmClick: () -> Unit = {}
 ) {
-    // 1. Deteksi Tema Sistem (Mode Gelap/Terang)
     val isDarkMode = isSystemInDarkTheme()
     val panelBgColor = if (isDarkMode) DarkCharcoal else BrokenWhite
     val contentColor = if (isDarkMode) BrokenWhite else DarkCharcoal
     val overlayButtonBg = if (isDarkMode) DarkCharcoal.copy(alpha = 0.6f) else BrokenWhite.copy(alpha = 0.8f)
 
-    // 2. State untuk menampilkan Dialog Info
     var showInfoDialog by remember { mutableStateOf(false) }
 
-    // Background utama layar berwarna gelap
     Box(modifier = Modifier.fillMaxSize().background(Color.Black)) {
 
         Column(modifier = Modifier.fillMaxSize()) {
-            // --- AREA ATAS (Kamera / Preview Background) ---
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .weight(1f) // Fleksibel mengisi sisa ruang atas
+                    .weight(1f)
             ) {
-                // Header: Tombol Back, Judul, & Info
+
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -79,7 +75,7 @@ fun ImagePreviewScreen(
                         )
                     }
 
-                    // Tombol Info (Memicu pop-up)
+
                     IconButton(
                         onClick = { showInfoDialog = true },
                         modifier = Modifier.background(overlayButtonBg, CircleShape)
@@ -88,7 +84,7 @@ fun ImagePreviewScreen(
                     }
                 }
 
-                // Frame setengah (Aksen desain)
+
                 Box(
                     modifier = Modifier
                         .fillMaxSize()
@@ -99,7 +95,7 @@ fun ImagePreviewScreen(
                         val cornerLength = 120f
                         val cornerRadius = 40f
 
-                        // Top Left
+
                         drawPath(
                             path = androidx.compose.ui.graphics.Path().apply {
                                 moveTo(0f, cornerLength)
@@ -110,7 +106,7 @@ fun ImagePreviewScreen(
                             style = Stroke(width = strokeWidth, cap = StrokeCap.Round)
                         )
 
-                        // Top Right
+
                         drawPath(
                             path = androidx.compose.ui.graphics.Path().apply {
                                 moveTo(size.width - cornerLength, 0f)
@@ -124,18 +120,18 @@ fun ImagePreviewScreen(
                 }
             }
 
-            // --- AREA BAWAH (Bottom Panel / Sheet) ---
+
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    // Background akan otomatis gelap/terang
+
                     .background(panelBgColor, RoundedCornerShape(topStart = 32.dp, topEnd = 32.dp))
                     .padding(vertical = 24.dp, horizontal = 24.dp),
                 contentAlignment = Alignment.TopCenter
             ) {
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
 
-                    // Handle bar modern
+
                     Box(
                         modifier = Modifier
                             .width(48.dp)
@@ -146,7 +142,7 @@ fun ImagePreviewScreen(
 
                     Spacer(modifier = Modifier.height(16.dp))
 
-                    // Teks Instruksi (Warna adaptif)
+
                     Text(
                         text = "Apakah foto sudah terlihat jelas?",
                         style = MaterialTheme.typography.bodyLarge,
@@ -156,13 +152,13 @@ fun ImagePreviewScreen(
 
                     Spacer(modifier = Modifier.height(20.dp))
 
-                    // Kotak Preview Gambar
+
                     Box(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .aspectRatio(1f) // Buat kotak presisi (1:1)
+                            .aspectRatio(1f)
                             .clip(RoundedCornerShape(16.dp))
-                            .background(BrokenWhite) // Background foto tetap terang agar menonjol
+                            .background(BrokenWhite)
                             .border(2.dp, RoyalGold.copy(alpha = 0.5f), RoundedCornerShape(16.dp)),
                         contentAlignment = Alignment.Center
                     ) {
@@ -176,13 +172,13 @@ fun ImagePreviewScreen(
 
                     Spacer(modifier = Modifier.height(32.dp))
 
-                    // Tombol aksi bawah (Batal & Lanjut)
+
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        // Tombol Ulangi
+
                         OutlinedButton(
                             onClick = onCancelClick,
                             modifier = Modifier
@@ -199,7 +195,7 @@ fun ImagePreviewScreen(
                             )
                         }
 
-                        // Tombol Gunakan Foto
+
                         Button(
                             onClick = onConfirmClick,
                             modifier = Modifier
@@ -209,7 +205,7 @@ fun ImagePreviewScreen(
                             shape = RoundedCornerShape(16.dp),
                             colors = ButtonDefaults.buttonColors(
                                 containerColor = RoyalGold,
-                                contentColor = DarkCharcoal // Teks tetap gelap agar kontras dengan emas
+                                contentColor = DarkCharcoal
                             )
                         ) {
                             Text(
@@ -222,7 +218,7 @@ fun ImagePreviewScreen(
             }
         }
 
-        // --- TAMPILAN POP-UP INFORMASI (DIALOG) ---
+
         if (showInfoDialog) {
             AlertDialog(
                 onDismissRequest = { showInfoDialog = false },

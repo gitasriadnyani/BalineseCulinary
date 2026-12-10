@@ -9,7 +9,6 @@ object JsonHelper {
     fun getKulinerData(context: Context): List<Kuliner> {
         val jsonString: String
         try {
-            // Membaca file JSON dari folder assets
             jsonString = context.assets.open("deskripsi(fix).json")
                 .bufferedReader()
                 .use { it.readText() }
@@ -18,7 +17,6 @@ object JsonHelper {
             return emptyList()
         }
 
-        // Mengubah teks JSON menjadi List<Kuliner>
         val listKulinerType = object : TypeToken<List<Kuliner>>() {}.type
         return Gson().fromJson(jsonString, listKulinerType)
     }
