@@ -59,11 +59,11 @@ The selected model is integrated into **FoodLens**, an Android application devel
 ### Application Preview
 
 <p align="center">
-  <img src="https://github.com/gitasriadnyani/BalineseCulinary/blob/main/app/screenshoot_apps/2.%20homescreen.png" width="180" />
-  <img src="https://github.com/gitasriadnyani/BalineseCulinary/blob/main/app/screenshoot_apps/5.%20pustaka_kuliner_makanan.png" width="180" />
-  <img src="https://github.com/gitasriadnyani/BalineseCulinary/blob/main/app/screenshoot_apps/7.%20pustaka_kuliner_hasil1.png" width="180" />
-  <img src="https://github.com/gitasriadnyani/BalineseCulinary/blob/main/app/screenshoot_apps/12.%20Hasil%20Identifikasi.png" width="180" />
-  <img src="https://github.com/gitasriadnyani/BalineseCulinary/blob/main/app/screenshoot_apps/13.%20Detail_kuliner1.png" width="180" />
+  <img src="https://github.com/gitasriadnyani/BalineseCulinary/blob/main/app/screenshoot_apps/2.%20homescreen.png" width="160" />
+  <img src="https://github.com/gitasriadnyani/BalineseCulinary/blob/main/app/screenshoot_apps/5.%20pustaka_kuliner_makanan.png" width="160" />
+  <img src="https://github.com/gitasriadnyani/BalineseCulinary/blob/main/app/screenshoot_apps/7.%20pustaka_kuliner_hasil1.png" width="160" />
+  <img src="https://github.com/gitasriadnyani/BalineseCulinary/blob/main/app/screenshoot_apps/12.%20Hasil%20Identifikasi.png" width="160" />
+  <img src="https://github.com/gitasriadnyani/BalineseCulinary/blob/main/app/screenshoot_apps/13.%20Detail_kuliner1.png" width="160" />
 </p>
 
 ### Application Features
