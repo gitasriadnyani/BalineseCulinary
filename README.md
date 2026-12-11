@@ -51,11 +51,6 @@ The dataset contains 6,300 images distributed across 21 classes.
 | **Total** | **6,300** |
 
 Each class contains 300 images.
-
-The original dataset is available on Kaggle:
-
-**[DataKulinerTradisionalBali – Kaggle](https://www.kaggle.com/datasets/198341c18f6a72f75fb1eb0d84d917fbd1b42fd7a70cd56406850de2a11afd36)**
-
 ## FoodLens Android Application
 
 The selected model is integrated into **FoodLens**, an Android application developed to recognize traditional Balinese cuisine.
