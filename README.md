@@ -52,6 +52,10 @@ The dataset contains 6,300 images distributed across 21 classes.
 
 Each class contains 300 images.
 
+The original dataset is available on Kaggle:
+
+**[DataKulinerTradisionalBali – Kaggle](https://www.kaggle.com/datasets/198341c18f6a72f75fb1eb0d84d917fbd1b42fd7a70cd56406850de2a11afd36)**
+
 ## FoodLens Android Application
 
 The selected model is integrated into **FoodLens**, an Android application developed to recognize traditional Balinese cuisine.
@@ -124,6 +128,35 @@ BalineseCulinary/
 ```
 
 *Note: This is a simplified overview of the repository structure.*
+
+## Related Projects and Resources
+
+This Android application is part of a broader research project that includes the original image dataset, trained machine learning models, experimental notebooks, and model outputs.
+
+### 1. Original Image Dataset
+
+The dataset used for model development and evaluation contains 6,300 images across 21 traditional Balinese culinary classes.
+
+**Kaggle:** [DataKulinerTradisionalBali](https://www.kaggle.com/datasets/198341c18f6a72f75fb1eb0d84d917fbd1b42fd7a70cd56406850de2a11afd36)
+
+### 2. Trained Model Outputs
+
+A collection of trained model files generated from four CNN architectures:
+
+- Custom CNN
+- EfficientNetB0
+- MobileNetV2
+- ResNet50
+
+The collection includes outputs from Flat and Hierarchical Classification experiments.
+
+**Kaggle:** [KulinerTradisionalBali_Output](https://kaggle.com/datasets/01c8a531b298916989977d8a72603c09a716c0aca2a87397777b342654c34dcc)
+
+### 3. Machine Learning Models and Notebooks
+
+The GitHub repository contains the model development notebooks, training experiments, source code, and selected evaluation documentation, including confusion matrices, accuracy results, and classification reports.
+
+**GitHub:** [BalineseCulinaryModels](https://github.com/gitasriadnyani/BalineseCulinaryModels)
 
 ## Installation
 
